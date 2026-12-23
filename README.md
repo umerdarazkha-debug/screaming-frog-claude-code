@@ -149,6 +149,10 @@ Older versions of the server (0.4.1 and earlier) break with version 2 of the `mc
 - The MCP server is [screaming-frog-mcp](https://github.com/bzsasson/screaming-frog-mcp) by Boaz Sasson (MIT). This repo is a setup guide and some extras around it; it doesn't include or change the server.
 - Screaming Frog SEO Spider is a product of Screaming Frog Ltd. This guide isn't affiliated with them.
 
+## Who made this
+
+Built by [Umer Daraz Khan](https://umerdarazkha-debug.github.io/), an SEO and AI search consultant. If you'd like me to check how ChatGPT, Gemini, Perplexity and Google AI Overviews describe your business, see the [AI Search Visibility Audit](https://umerdarazkha-debug.github.io/#audit).
+
 ## License
 
 MIT. Use it, change it, share it.
